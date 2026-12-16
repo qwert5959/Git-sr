@@ -1,6 +1,6 @@
 using System;
 
-class App
+class App1
 {
     static void Main()
     {
