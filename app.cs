@@ -4,8 +4,7 @@ class App
 {
     static void Main()
     {
-        int result = Subtract(30, 12);
-        Console.WriteLine($"Разность: {result}");
+        Console.WriteLine("Калькулятор v2.0-FINAL");
     }
 
     static int Subtract(int a, int b)
